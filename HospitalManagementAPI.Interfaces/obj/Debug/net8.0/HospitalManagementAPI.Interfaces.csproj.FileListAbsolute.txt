@@ -1,0 +1,15 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\bin\Debug\net8.0\HospitalManagementAPI.Interfaces.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\bin\Debug\net8.0\HospitalManagementAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\bin\Debug\net8.0\HospitalManagementAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\bin\Debug\net8.0\HospitalMAnagementAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\bin\Debug\net8.0\HospitalMAnagementAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\Hospital.6C03F5F3.Up2Date
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\refint\HospitalManagementAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\HospitalManagementAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalManagementAPI.Interfaces\obj\Debug\net8.0\ref\HospitalManagementAPI.Interfaces.dll

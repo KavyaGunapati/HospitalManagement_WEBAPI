@@ -1,0 +1,11 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\bin\Debug\net8.0\HospitalMAnagementAPI.Models.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\bin\Debug\net8.0\HospitalMAnagementAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\bin\Debug\net8.0\HospitalMAnagementAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\refint\HospitalMAnagementAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\HospitalMAnagementAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\HospitalManagementAPI\HospitalMAnagementAPI.Models\obj\Debug\net8.0\ref\HospitalMAnagementAPI.Models.dll
